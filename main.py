@@ -59,6 +59,9 @@ while True:
         conta = meu_banco.buscar_conta(num)
         if conta:
             print(f"Saldo atual: R$ {conta.saldo:.2f}") 
+        
+        else:
+            print("Conta não encontrada.")
 
     elif opcao == "5":
         num = input("Número da conta: ")
